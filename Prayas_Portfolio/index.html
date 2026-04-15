@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Prayas Pachauri | AI &amp; ML Enthusiast</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ff716c",
+                        "secondary-dim": "#ce7eec",
+                        "background": "#0b0e14",
+                        "surface-variant": "#22262f",
+                        "secondary-fixed": "#f2c1ff",
+                        "error-container": "#9f0519",
+                        "surface-container-lowest": "#000000",
+                        "on-secondary-fixed": "#580078",
+                        "on-surface": "#ecedf6",
+                        "on-primary-fixed": "#002c37",
+                        "outline": "#73757d",
+                        "on-background": "#ecedf6",
+                        "surface-dim": "#0b0e14",
+                        "outline-variant": "#45484f",
+                        "on-secondary": "#4c0068",
+                        "surface-container-highest": "#22262f",
+                        "on-error": "#490006",
+                        "inverse-primary": "#00687e",
+                        "primary": "#6dddff",
+                        "secondary-container": "#6e208c",
+                        "secondary": "#dd8bfb",
+                        "on-tertiary-container": "#0f002e",
+                        "on-primary-fixed-variant": "#004c5d",
+                        "tertiary": "#ae89ff",
+                        "on-primary": "#004c5e",
+                        "on-tertiary-fixed-variant": "#4806a3",
+                        "surface-container-high": "#1c2028",
+                        "on-error-container": "#ffa8a3",
+                        "on-tertiary-fixed": "#200051",
+                        "surface-container": "#161a21",
+                        "tertiary-container": "#a074fe",
+                        "tertiary-dim": "#ae89ff",
+                        "inverse-surface": "#f9f9ff",
+                        "error-dim": "#d7383b",
+                        "primary-fixed": "#00d2fd",
+                        "secondary-fixed-dim": "#ebadff",
+                        "on-surface-variant": "#a9abb3",
+                        "surface-tint": "#6dddff",
+                        "primary-dim": "#00c3eb",
+                        "surface-container-low": "#10131a",
+                        "inverse-on-surface": "#52555c",
+                        "on-tertiary": "#2a0066",
+                        "surface-bright": "#282c36",
+                        "on-secondary-fixed-variant": "#792c97",
+                        "tertiary-fixed-dim": "#b290ff",
+                        "tertiary-fixed": "#bea1ff",
+                        "on-primary-container": "#004352",
+                        "primary-fixed-dim": "#00c3eb",
+                        "primary-container": "#00d2fd",
+                        "surface": "#0b0e14",
+                        "on-secondary-container": "#f1bfff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #0b0e14; color: #ecedf6; scroll-behavior: smooth; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-panel { background: rgba(22, 26, 33, 0.6); backdrop-filter: blur(12px); }
+        .hero-gradient { background: radial-gradient(circle at 10% 20%, rgba(109, 221, 255, 0.05) 0%, transparent 40%), radial-gradient(circle at 90% 80%, rgba(221, 139, 251, 0.05) 0%, transparent 40%); }
+        .skill-pill { transition: all 0.3s ease; }
+        .skill-pill:hover { background-color: #1c2028; transform: translateY(-2px); }
+        .nav-link-active { color: #6dddff; font-weight: bold; border-bottom: 2px solid #6dddff; }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary/30">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-950/60 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="text-2xl font-bold tracking-tighter text-cyan-400 italic font-headline">
+                Synthetic.Dev
+            </div>
+<div class="hidden md:flex items-center gap-8 font-body text-sm tracking-wide">
+<a class="text-cyan-400 font-bold border-b-2 border-cyan-400 pb-1" href="#home">Home</a>
+<a class="text-slate-400 hover:text-slate-100 transition-colors" href="#about">About</a>
+<a class="text-slate-400 hover:text-slate-100 transition-colors" href="#skills">Skills</a>
+<a class="text-slate-400 hover:text-slate-100 transition-colors" href="#projects">Projects</a>
+<a class="text-slate-400 hover:text-slate-100 transition-colors" href="#contact">Contact</a>
+</div>
+<button class="bg-gradient-to-r from-primary to-tertiary text-on-primary-fixed px-6 py-2 rounded-full font-semibold transition-all hover:scale-95 active:opacity-80">
+                Resume
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 hero-gradient overflow-hidden" id="home">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="order-2 lg:order-1 space-y-8">
+<div class="space-y-4">
+<span class="text-secondary tracking-[0.3em] uppercase text-xs font-bold">The Neural Narrative</span>
+<h1 class="text-5xl lg:text-7xl font-headline font-bold leading-tight tracking-tighter">
+                        Prayas <span class="text-primary">Pachauri</span>
+</h1>
+<p class="text-xl lg:text-2xl text-on-surface-variant font-light italic">
+                        AI &amp; ML Enthusiast | Software Developer | Problem Solver
+                    </p>
+</div>
+<p class="text-lg text-on-surface-variant max-w-xl leading-relaxed">
+                    Motivated Computer Science graduate with a sharp focus on artificial intelligence and machine learning. Dedicated to building scalable, intelligent solutions that bridge the gap between complex data and human-centric experiences.
+                </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-gradient-to-r from-primary to-tertiary text-on-primary-fixed px-8 py-4 rounded-full font-bold flex items-center gap-2 hover:opacity-90 transition-all" href="#projects">
+                        View Projects
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<a class="border border-outline-variant/30 px-8 py-4 rounded-full font-bold hover:bg-surface-container-highest transition-all" href="#contact">
+                        Contact Me
+                    </a>
+</div>
+</div>
+<div class="order-1 lg:order-2 relative flex justify-center lg:justify-end">
+<div class="relative w-72 h-72 lg:w-96 lg:h-96">
+<div class="absolute inset-0 bg-gradient-to-br from-primary to-secondary rounded-full blur-3xl opacity-20 animate-pulse"></div>
+<img class="w-full h-auto object-contain grayscale hover:grayscale-0 transition-all duration-700" border-outline-variant/10 border" data-alt="Professional studio portrait of a young man with a confident expression, neutral background, cinematic lighting with subtle blue highlights" src="myphoto.jpeg" alt="Prayas Pachauri" />
+</div>
+</div>
+</div>
+</section>
+<!-- About & Education Bento Grid -->
+<section class="py-24 bg-surface-container-low" id="about">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Main About Card -->
+<div class="md:col-span-2 bg-surface-container-high rounded-xl p-10 flex flex-col justify-between">
+<div>
+<h2 class="text-3xl font-headline font-bold mb-6">About Me</h2>
+<p class="text-on-surface-variant leading-relaxed text-lg mb-8">
+                            Currently pursuing an <span class="text-secondary font-semibold">MCA in AI/ML</span> at Chandigarh University, my journey is driven by a fascination with neural architectures and predictive modeling. I specialize in turning raw data into actionable intelligence.
+                        </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">school</span>
+<div>
+<p class="text-sm text-on-surface-variant uppercase tracking-widest font-label">Current Degree</p>
+<p class="font-bold">MCA (AI/ML)</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">verified</span>
+<div>
+<p class="text-sm text-on-surface-variant uppercase tracking-widest font-label">Interests</p>
+<p class="font-bold">Scalable AI Solutions</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Education Detail Card -->
+<div class="bg-surface-container-high rounded-xl p-10 flex flex-col gap-6">
+<h3 class="text-xl font-headline font-bold">Education</h3>
+<div class="space-y-6">
+<div class="border-l-2 border-primary/30 pl-4">
+<p class="text-primary font-bold">2024 - 2026</p>
+<p class="font-semibold text-lg">MCA (AI/ML)</p>
+<p class="text-sm text-on-surface-variant">Chandigarh University</p>
+</div>
+<div class="border-l-2 border-secondary/30 pl-4">
+<p class="text-secondary font-bold">2020 - 2023</p>
+<p class="font-semibold text-lg">B.Sc Computer Science</p>
+<p class="text-sm text-on-surface-variant">Graduated with Distinction</p>
+</div>
+</div>
+</div>
+<!-- Certifications Card -->
+<div class="md:col-span-3 bg-surface-container-highest rounded-xl p-10 flex flex-col lg:flex-row items-center gap-8">
+<div class="flex-1">
+<h3 class="text-xl font-headline font-bold mb-2">Global Certifications</h3>
+<p class="text-on-surface-variant">Validated expertise from industry-leading platforms.</p>
+</div>
+<div class="flex flex-wrap gap-4 flex-2">
+<div class="bg-surface-bright/50 px-6 py-4 rounded-lg flex items-center gap-4 group hover:bg-surface-bright transition-all">
+<span class="material-symbols-outlined text-primary">analytics</span>
+<div>
+<p class="font-bold">Sequence Model</p>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Coursera</p>
+</div>
+</div>
+<div class="bg-surface-bright/50 px-6 py-4 rounded-lg flex items-center gap-4 group hover:bg-surface-bright transition-all">
+<span class="material-symbols-outlined text-secondary">psychology</span>
+<div>
+<p class="font-bold">AI for Decision Makers</p>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Professional Cert</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-24 bg-surface" id="skills">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16 space-y-4">
+<h2 class="text-4xl font-headline font-bold">Technical <span class="text-primary">Arsenal</span></h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Mastering the technologies that power the modern synthetic world.</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6">
+<!-- Skill Pill -->
+<div class="skill-pill bg-surface-container-low p-6 rounded-xl text-center flex flex-col items-center gap-4">
+<div class="w-12 h-12 flex items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<span class="font-semibold">Python</span>
+</div>
+<div class="skill-pill bg-surface-container-low p-6 rounded-xl text-center flex flex-col items-center gap-4">
+<div class="w-12 h-12 flex items-center justify-center rounded-full bg-secondary/10 text-secondary">
+<span class="material-symbols-outlined">coffee</span>
+</div>
+<span class="font-semibold">Java</span>
+</div>
+<div class="skill-pill bg-surface-container-low p-6 rounded-xl text-center flex flex-col items-center gap-4">
+<div class="w-12 h-12 flex items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">database</span>
+</div>
+<span class="font-semibold">MySQL</span>
+</div>
+<div class="skill-pill bg-surface-container-low p-6 rounded-xl text-center flex flex-col items-center gap-4">
+<div class="w-12 h-12 flex items-center justify-center rounded-full bg-secondary/10 text-secondary">
+<span class="material-symbols-outlined">data_object</span>
+</div>
+<span class="font-semibold">PyCaret</span>
+</div>
+<div class="skill-pill bg-surface-container-low p-6 rounded-xl text-center flex flex-col items-center gap-4">
+<div class="w-12 h-12 flex items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">code</span>
+</div>
+<span class="font-semibold">JavaScript</span>
+</div>
+<div class="skill-pill bg-surface-container-low p-6 rounded-xl text-center flex flex-col items-center gap-4">
+<div class="w-12 h-12 flex items-center justify-center rounded-full bg-secondary/10 text-secondary">
+<span class="material-symbols-outlined">html</span>
+</div>
+<span class="font-semibold">HTML/CSS</span>
+</div>
+<div class="skill-pill bg-surface-container-low p-6 rounded-xl text-center flex flex-col items-center gap-4">
+<div class="w-12 h-12 flex items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">fork_right</span>
+</div>
+<span class="font-semibold">Git</span>
+</div>
+<div class="skill-pill bg-surface-container-low p-6 rounded-xl text-center flex flex-col items-center gap-4">
+<div class="w-12 h-12 flex items-center justify-center rounded-full bg-secondary/10 text-secondary">
+<span class="material-symbols-outlined">table_chart</span>
+</div>
+<span class="font-semibold">Excel</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-24 bg-surface-container-low" id="projects">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div class="space-y-4">
+<h2 class="text-4xl font-headline font-bold">Featured <span class="text-secondary">Projects</span></h2>
+<p class="text-on-surface-variant max-w-lg">A showcase of intelligent systems and software solutions developed using cutting-edge technologies.</p>
+</div>
+<a class="text-primary hover:underline flex items-center gap-2 font-bold mb-2" href="https://github.com/Prayas12ui" target="_blank">
+                    View all on GitHub <span class="material-symbols-outlined">open_in_new</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Project Card 1 -->
+<div class="group bg-surface-container-high rounded-2xl overflow-hidden hover:translate-y-[-8px] transition-all duration-500">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A clean data visualization dashboard showing career placement statistics with blue neon accents on a dark interface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4JGWuJwEG3I1pQGdlosZz4nVm_u5Vw_HdS37m5HvWwSzsqBX1Oa4ofX6hg-2Ga4S4kTFVjmrmLxYjYm8ckw2odvLV-mx8lrMr56sRhfVjLZxGXuGQaM7yYSwrnt14rk8pm467SWSsNPjatefNnRiIR5ppsuL6ZMHvwlj04JaYk8B8utyb50pArNPOVwZU9NzUExKXs2zNqR2OziCNiwXgaLFWKO_x0UeNPP_eu7NeRvgMilFPPRQAkzqYqA3LBG-mL69nrDEQ36vW"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-high to-transparent"></div>
+<div class="absolute bottom-4 left-6 flex gap-2">
+<span class="px-3 py-1 bg-primary/20 text-primary text-xs font-bold rounded-full backdrop-blur-md">Python</span>
+<span class="px-3 py-1 bg-secondary/20 text-secondary text-xs font-bold rounded-full backdrop-blur-md">ML</span>
+</div>
+</div>
+<div class="p-8 space-y-4">
+<h3 class="text-2xl font-headline font-bold">Student Placement Prediction</h3>
+<p class="text-on-surface-variant">An advanced predictive engine built with PyCaret to analyze academic metrics and forecast career outcomes with high accuracy.</p>
+<div class="pt-4 flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+<span class="text-xs uppercase tracking-widest text-on-surface-variant font-bold">Live Project</span>
+</div>
+<a class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-primary hover:text-on-primary-fixed transition-all" href="https://github.com/Prayas12ui" target="_blank">
+<span class="material-symbols-outlined">link</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="group bg-surface-container-high rounded-2xl overflow-hidden hover:translate-y-[-8px] transition-all duration-500">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Code on a monitor with a dark room aesthetic, focusing on Java syntax and database connections, dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTPIVoF0jmfuwfAvY09dnqrnWf-A0z7RqHlARXowx5tfZR_HTxkzbYZWyI7DnfjRoUpvW4n9VFR2hojps_TpUHmPUAcRTIR8odQsdsbmfmIyCYs-XOBX6iVBdly7nFzh55wjFWRgXpc3oTBsicPBO2gP3UZyBPfyUfPcz0bmTHgsXOPVoa0_fk04DK7u9Glskb-HnXO1KjxB3dftXqWHaCS_DrSfgQXZWE5qiEteu0UIdOAgThvtLqvO9F_oDp3RZsAYbA6I6xF2Cl"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-high to-transparent"></div>
+<div class="absolute bottom-4 left-6 flex gap-2">
+<span class="px-3 py-1 bg-primary/20 text-primary text-xs font-bold rounded-full backdrop-blur-md">Java</span>
+<span class="px-3 py-1 bg-secondary/20 text-secondary text-xs font-bold rounded-full backdrop-blur-md">MySQL</span>
+</div>
+</div>
+<div class="p-8 space-y-4">
+<h3 class="text-2xl font-headline font-bold">Student Management System</h3>
+<p class="text-on-surface-variant">A robust enterprise-level system for managing academic records, leveraging Java for logic and MySQL for persistent, high-performance storage.</p>
+<div class="pt-4 flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+<span class="text-xs uppercase tracking-widest text-on-surface-variant font-bold">Stable Build</span>
+</div>
+<a class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-secondary hover:text-on-secondary-fixed transition-all" href="https://github.com/Prayas12ui" target="_blank">
+<span class="material-symbols-outlined">link</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project Card 3 -->
+<div class="group bg-surface-container-high rounded-2xl overflow-hidden hover:translate-y-[-8px] transition-all duration-500">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Abstract neural network representation with glowing nodes and connecting lines in deep blue and purple tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp0u4QA0oHWkWeVW9k_vhrC7FaToFaQgdBjaVSxY5XmS6RGM4cJwgjEFSGEDmoVl_-7gBJ8u0bnoGLMYYg0pFaKl-tlBXS6rbnYpybGG5VhiU7LUzJl7ux_TfJD6TclMDfw7IA9T0vwDmZPPQS8VFgNVYfeNzrr5zHGSiN8NkF0k9Czizwkm9Qq4314e1yM8bPC4I9bMIpmt0nCkJxbmnPu9uA9f2XNtln2EGsp-660oHpEkAQUCBlB9-LvgaW4HZgyjyqlJpskjTJ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-high to-transparent"></div>
+<div class="absolute bottom-4 left-6 flex gap-2">
+<span class="px-3 py-1 bg-primary/20 text-primary text-xs font-bold rounded-full backdrop-blur-md">Python</span>
+<span class="px-3 py-1 bg-secondary/20 text-secondary text-xs font-bold rounded-full backdrop-blur-md">NLP</span>
+</div>
+</div>
+<div class="p-8 space-y-4">
+<h3 class="text-2xl font-headline font-bold">College Chatbot</h3>
+<p class="text-on-surface-variant">An AI-driven conversational agent that provides instant support to students by parsing natural language queries about college life.</p>
+<div class="pt-4 flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+<span class="text-xs uppercase tracking-widest text-on-surface-variant font-bold">Beta Testing</span>
+</div>
+<a class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-primary hover:text-on-primary-fixed transition-all" href="https://github.com/Prayas12ui" target="_blank">
+<span class="material-symbols-outlined">link</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project Card 4 -->
+<div class="group bg-surface-container-high rounded-2xl overflow-hidden hover:translate-y-[-8px] transition-all duration-500">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Interior of a modern cinema with red seats and a large screen, atmospheric lighting and soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0MvGHuriUENWrL1PolODTIOGezk-8D3Ep_qstbqPtDEY_pwp1wajXiQ9I5ZiqqmLV8huHEAXntHi6Kz360omM1-gQjI_iAdjMCXrWRVgeEagvwFWBx7I-FCXc-NrhP8wXUCIGm2rhrROneOj0mj4MC5cUWvXZIsLDu-dppCZ_QMmsbRG65yUHHkWpe5BM9DjTBwFllph7R7b8505fZPIt36kL_B2f0lr8c4ycpI1VLvnBePNXJG3mjDGbSgdB_S8NEm-Jf6Kp9f14"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-high to-transparent"></div>
+<div class="absolute bottom-4 left-6 flex gap-2">
+<span class="px-3 py-1 bg-primary/20 text-primary text-xs font-bold rounded-full backdrop-blur-md">Java</span>
+<span class="px-3 py-1 bg-secondary/20 text-secondary text-xs font-bold rounded-full backdrop-blur-md">Database</span>
+</div>
+</div>
+<div class="p-8 space-y-4">
+<h3 class="text-2xl font-headline font-bold">Movie Ticket Booking System</h3>
+<p class="text-on-surface-variant">A full-stack desktop application designed for seamless cinema operations, from seat selection to real-time inventory management.</p>
+<div class="pt-4 flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+<span class="text-xs uppercase tracking-widest text-on-surface-variant font-bold">Completed</span>
+</div>
+<a class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-secondary hover:text-on-secondary-fixed transition-all" href="https://github.com/Prayas12ui" target="_blank">
+<span class="material-symbols-outlined">link</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 bg-surface" id="contact">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+<div class="space-y-8">
+<div class="space-y-4">
+<h2 class="text-4xl font-headline font-bold">Let's <span class="text-primary">Connect</span></h2>
+<p class="text-on-surface-variant text-lg">Have a project in mind or want to discuss AI trends? My inbox is always open for interesting conversations.</p>
+</div>
+<div class="space-y-6">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 bg-surface-container-high flex items-center justify-center rounded-full text-primary">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant uppercase tracking-[0.2em] font-label">Email</p>
+<p class="font-bold">prayaspachauri27@gmail.com</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 bg-surface-container-high flex items-center justify-center rounded-full text-secondary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant uppercase tracking-[0.2em] font-label">Location</p>
+<p class="font-bold">Chandigarh, India</p>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-6">
+  <div class="w-14 h-14 rounded-2xl bg-white/5 flex items-center justify-center">
+    <span class="text-2xl text-purple-400">📞</span>
+  </div>
+  <div>
+    <p class="text-sm tracking-[0.3em] text-gray-400 uppercase">Phone</p>
+    <h3 class="text-2xl font-semibold text-white">+91 9758505991</h3>
+  </div>
+</div>
+<div class="flex gap-4 pt-4">
+  <a href="https://wa.me/919758505991" target="_blank"
+     class="w-14 h-14 bg-surface-container-high rounded-2xl flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all duration-300">
+    <span class="material-symbols-outlined">chat</span>
+  </a>
+
+  <a href="tel:+919758505991"
+     class="w-14 h-14 bg-surface-container-high rounded-2xl flex items-center justify-center hover:bg-secondary hover:text-on-secondary transition-all duration-300">
+    <span class="material-symbols-outlined">call</span>
+  </a>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 lg:p-10 rounded-3xl border border-outline-variant/10">
+<form action=https://formspree.io/f/mgoroyno method="POST" class="space-y-6">
+    <input type="hidden" name="_subject" value="New Message from Portfolio">
+<div class="space-y-2">
+<label class="text-xs text-on-surface-variant uppercase tracking-widest font-bold">Full Name</label>
+<input type="text" name="name" class="w-full bg-surface-container-lowest border-none rounded-xl px-6 py-4" placeholder="John Doe" required>
+</div>
+<div class="space-y-2">
+<label class="text-xs text-on-surface-variant uppercase tracking-widest font-bold">Email Address</label>
+<input type="email" name="email" class="w-full bg-surface-container-lowest border-none rounded-xl px-6 py-4" placeholder="john@example.com" required>
+</div>
+<div class="space-y-2">
+<label class="text-xs text-on-surface-variant uppercase tracking-widest font-bold">Message</label>
+><textarea name="message" class="w-full bg-surface-container-lowest border-none rounded-xl px-6 py-4 h-32" placeholder="How can I help you?" required></textarea>
+</div>
+<button class="w-full bg-gradient-to-r from-primary to-secondary text-on-primary-fixed py-4 rounded-xl font-bold hover:opacity-90 transition-all active:scale-95">
+                            Send Message
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-950 w-full py-12 border-t border-slate-800/30">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto px-8 gap-6">
+<p class="font-['Inter'] text-xs uppercase tracking-[0.2em] text-slate-500">
+                © 2024 THE NEURAL NARRATIVE. BUILT WITH SYNTHETIC INTELLIGENCE.
+            </p>
+<div class="flex gap-8">
+<a class="text-slate-500 hover:text-purple-400 transition-colors duration-300 opacity-80 hover:opacity-100 uppercase tracking-widest text-xs font-bold" href="https://github.com/Prayas12ui">GitHub</a>
+<a class="text-slate-500 hover:text-purple-400 transition-colors duration-300 opacity-80 hover:opacity-100 uppercase tracking-widest text-xs font-bold" href="https://www.linkedin.com/in/prayas-pachauri-913201317/">LinkedIn</a>
+<a class="text-slate-500 hover:text-purple-400 transition-colors duration-300 opacity-80 hover:opacity-100 uppercase tracking-widest text-xs font-bold" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+</body></html>
